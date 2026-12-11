@@ -1,0 +1,68 @@
+COMO PUBLICAR MINION ARENA 350 EN RENDER (GRATIS)
+==================================================
+
+Render NO se instala. Es una pagina web: https://render.com
+Pero Render necesita que los archivos esten primero en GitHub (otra pagina
+gratis). Son 5 pasos y no hace falta saber programar.
+
+IMPORTANTE: subi SOLO el contenido de esta carpeta
+"MinionArenaWeb_Publicar" (no la carpeta en si, sino lo que hay adentro).
+
+--------------------------------------------------
+PASO 1. Crear cuenta en GitHub
+--------------------------------------------------
+1. Abri https://github.com en el navegador.
+2. Toca "Sign up".
+3. Pone tu email, una contrasena y un nombre de usuario.
+4. Confirma el email que te llega.
+
+--------------------------------------------------
+PASO 2. Crear el lugar donde van los archivos
+--------------------------------------------------
+1. Arriba a la derecha, toca el signo "+" y elegi "New repository".
+2. En "Repository name" escribi: minion-arena-350
+3. Marca la opcion "Public".
+4. Toca el boton verde "Create repository".
+
+--------------------------------------------------
+PASO 3. Subir los archivos
+--------------------------------------------------
+1. En la pagina del repositorio, toca el enlace
+   "uploading an existing file".
+2. Abri en tu computadora la carpeta:
+   C:\Users\Pia\Documents\Proyecto predeterminado\MinionArenaWeb_Publicar
+3. Selecciona TODO lo que hay adentro (Ctrl + A).
+4. Arrastralo con el mouse a la pagina de GitHub.
+5. Espera a que terminen de subir y toca "Commit changes".
+
+--------------------------------------------------
+PASO 4. Crear cuenta en Render
+--------------------------------------------------
+1. Abri https://render.com
+2. Toca "Get Started" y elegi "GitHub".
+3. Autoriza a Render para ver tus repositorios.
+
+--------------------------------------------------
+PASO 5. Publicar
+--------------------------------------------------
+1. En Render, toca "New +" y elegi "Blueprint".
+2. Elegi el repositorio "minion-arena-350".
+3. Toca "Apply" o "Deploy".
+4. Espera 3 a 5 minutos.
+5. Render te muestra un enlace parecido a:
+   https://minion-arena-350.onrender.com
+   Ese es el enlace definitivo. Copialo y compartilo.
+
+--------------------------------------------------
+COSAS QUE TENES QUE SABER
+--------------------------------------------------
+- El plan gratis de Render apaga la pagina si nadie entra por 15 minutos.
+  La primera visita despues de eso puede tardar hasta 1 minuto en abrir.
+  Es normal: espera y despues anda rapido.
+- El juego funciona completo, incluido el modo online, porque Render ejecuta
+  el servidor del juego.
+- Si mas adelante cambio el juego, hay que volver a subir los archivos
+  cambiados a GitHub. Render se actualiza solo.
+- No subas la carpeta "server\node_modules": no esta incluida en esta copia.
+
+Si algo falla, sacale una foto a la pantalla del error y mandala.

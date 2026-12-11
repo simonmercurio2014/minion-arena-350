@@ -1,0 +1,19 @@
+{
+  "name": "minion-arena-350-server",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Servidor autoritativo de MINION ARENA 350 v2.0 (HTTP estático + WebSockets).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test/server.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

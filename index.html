@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d091a">
+  <meta name="description" content="MINION ARENA 350 v2.0 — shooter multijugador en primera persona, gratis y sin instalación.">
+  <title>MINION ARENA 350 — v2.0</title>
+  <link rel="icon" href="assets/ui/minion.ico">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="loading" class="loading-screen">
+    <div class="loading-logo">
+      <span class="logo-eye"></span>
+      <div>
+        <h1>MINION <em>ARENA</em> <b>350</b></h1>
+        <p>VERSIÓN 2.0 · WEB MULTIJUGADOR</p>
+      </div>
+    </div>
+    <div class="loading-bar"><i id="loading-progress"></i></div>
+    <p id="loading-status">Cargando recursos…</p>
+    <div class="loading-tips" id="loading-tip">Consejo: el rayo duplica tu daño durante 9 segundos.</div>
+  </div>
+
+  <div id="menu-shell" class="app-shell hidden">
+    <canvas id="menu-bg" aria-hidden="true"></canvas>
+    <header class="topbar">
+      <button class="brand" data-panel="home" aria-label="Inicio">
+        <span class="brand-eye"></span>
+        <span class="brand-text">MINION <em>ARENA</em> <b>350</b></span>
+        <span class="version-chip">v2.0</span>
+      </button>
+      <div class="topbar-right">
+        <div class="status-pill" id="server-pill" title="Estado del servidor">
+          <span class="dot offline"></span><span id="server-pill-text">MODO LOCAL</span>
+        </div>
+        <div class="profile-chip" id="profile-chip">
+          <span class="profile-avatar" id="profile-avatar">O</span>
+          <span><b id="profile-name">INVITADO</b><small id="profile-sub">PERFIL LOCAL</small></span>
+        </div>
+        <button class="icon-btn" id="btn-music" title="Música (M)">♪</button>
+        <button class="icon-btn" id="btn-fullscreen" title="Pantalla completa (F11)">⛶</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidenav" id="sidenav">
+        <button class="nav-item active" data-panel="home"><span class="nav-ico">▶</span><span>JUGAR</span></button>
+        <button class="nav-item" data-panel="local"><span class="nav-ico">⌂</span><span>JUGAR LOCAL</span></button>
+        <button class="nav-item" data-panel="online"><span class="nav-ico">◎</span><span>JUGAR ONLINE</span></button>
+        <button class="nav-item" data-panel="fighters"><span class="nav-ico">◉</span><span>LUCHADORES</span></button>
+        <button class="nav-item" data-panel="weapons"><span class="nav-ico">⌁</span><span>ARMAS</span></button>
+        <button class="nav-item" data-panel="customize"><span class="nav-ico">✦</span><span>PERSONALIZACIÓN</span></button>
+        <button class="nav-item" data-panel="tournaments"><span class="nav-ico">♛</span><span>TORNEOS</span></button>
+        <button class="nav-item" data-panel="stats"><span class="nav-ico">▤</span><span>ESTADÍSTICAS</span></button>
+        <button class="nav-item" data-panel="settings"><span class="nav-ico">⚙</span><span>CONFIGURACIÓN</span></button>
+        <button class="nav-item" data-panel="help"><span class="nav-ico">?</span><span>AYUDA</span></button>
+      </aside>
+      <main id="panel" class="panel" tabindex="-1"></main>
+    </div>
+    <footer class="footer">
+      <span>ENTER jugar · TAB cambiar sección · M música · F11 pantalla completa · F12 captura en partida · ESC volver</span>
+      <span>MINION ARENA 350 v2.0 · HTML5 + Canvas + WebSockets</span>
+    </footer>
+  </div>
+
+  <div id="game-shell" class="game-shell hidden">
+    <canvas id="game-canvas"></canvas>
+    <div id="game-overlay" class="game-overlay hidden"></div>
+    <div id="game-hint" class="game-hint hidden"></div>
+  </div>
+
+  <div id="toast-container" class="toast-container"></div>
+  <div id="modal-root" class="modal-root hidden"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
